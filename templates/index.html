@@ -211,13 +211,19 @@
 
       <div class="numeros-grid">
         <div class="numeros-card">
-          <h3>Pernoctaciones por región</h3>
-          <ul class="barras">
+          <h3>Comparación por región</h3>
+          <div class="num-tools" role="group" aria-label="Indicador de la comparación">
+            <button type="button" class="chip" data-metrica="pernoctaciones" aria-pressed="true">Pernoctaciones</button>
+            <button type="button" class="chip" data-metrica="viajeros" aria-pressed="false">Viajeros</button>
+            <button type="button" class="chip" data-metrica="no_residentes_pct" aria-pressed="false">No residentes</button>
+            <button type="button" class="chip" data-metrica="ocupacion_plazas" aria-pressed="false">Ocupación de plazas</button>
+          </div>
+          <ul class="barras" id="barras-regiones">
             {% for r in est.regiones %}
-            <li style="--p:{{ r.parte }}%; --c:{{ r.color }}">
+            <li data-region="{{ r.id }}" tabindex="0" style="--p:{{ r.parte }}%; --c:{{ r.color }}">
               <span class="barra-nombre">{{ r.nombre }}</span>
               <span class="barra"><span class="barra-fill"></span></span>
-              <span class="barra-valor">{{ r.pernoctaciones|miles }} <small>{{ r.parte|coma }} %</small></span>
+              <span class="barra-valor" data-no-i18n>{{ r.pernoctaciones|miles }} <small>{{ r.parte|coma }} %</small></span>
             </li>
             {% endfor %}
           </ul>
@@ -347,6 +353,7 @@
       </div>
 
       <p class="fuente">Fuente: <strong>{{ est.fuente }}</strong>, <span class="periodo">{{ est.periodo }}</span>. <a href="{{ est.url }}" target="_blank" rel="noopener noreferrer">Ver la EOH en DIPEC</a>. {{ est.nota }}</p>
+      <script type="application/json" id="numeros-datos">{{ est|tojson }}</script>
     </div>
   </section>
 
@@ -794,5 +801,6 @@
 <script src="{{ url_for('static', filename='js/idioma.js') }}" defer></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 <script src="{{ url_for('static', filename='js/site.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/numeros.js') }}" defer></script>
 </body>
 </html>

@@ -624,6 +624,7 @@ select:focus-visible{outline:2px solid var(--rojo); outline-offset:1px}
   .barras li{grid-template-columns:96px minmax(0,1fr)}
   .barra-valor{grid-column:2; text-align:left}
   .kpi-num{font-size:1.4rem}
+  .num-tools .chip{font-size:.72rem}
 }
 
 .numeros-grid--parejo{grid-template-columns:1fr 1fr}
@@ -636,6 +637,32 @@ select:focus-visible{outline:2px solid var(--rojo); outline-offset:1px}
 .tabla-title:first-of-type{margin-top:0}
 .tabla-nota{font-size:.78rem; line-height:1.55; color:var(--tinta-suave); margin:0 0 .6rem; max-width:80ch}
 .tabla-nota strong{color:var(--tinta)}
+
+/* ---------- estadísticas interactivas ---------- */
+.num-tools{display:flex; flex-wrap:wrap; gap:.35rem; margin:-.1rem 0 .9rem}
+.num-tools .chip{font-size:.76rem; padding:.3rem .7rem}
+#numeros .barra-fill, #numeros .mes-alto span{
+  transition:width .7s cubic-bezier(.22,.61,.36,1), height .7s cubic-bezier(.22,.61,.36,1);
+}
+#numeros.js-anim .barra-fill{width:0}
+#numeros.js-anim .mes-alto span{height:0}
+#numeros.js-anim.num-visible .barra-fill{width:var(--p)}
+#numeros.js-anim.num-visible .mes-alto span{height:var(--h)}
+.barras li, .barras-mes li{position:relative}
+.barras li:focus-visible, .barras-mes li:focus-visible{outline:2px solid var(--rojo); outline-offset:2px; border-radius:6px}
+[data-tip]::after{
+  content:attr(data-tip); position:absolute; left:0; bottom:calc(100% + .35rem); z-index:8;
+  max-width:min(260px, 70vw); padding:.32rem .55rem; border-radius:7px;
+  background:var(--tinta); color:#fff8ee; font-size:.68rem; font-weight:600; line-height:1.35;
+  white-space:normal; opacity:0; pointer-events:none; transition:opacity .15s;
+  box-shadow:0 6px 18px -12px rgba(42,29,22,.9);
+}
+[data-tip]:hover::after, [data-tip]:focus-visible::after{opacity:1}
+.barras-mes [data-tip]::after{left:50%; transform:translateX(-50%); white-space:nowrap}
+@media (prefers-reduced-motion:reduce){
+  #numeros .barra-fill, #numeros .mes-alto span{transition:none}
+  [data-tip]::after{transition:none}
+}
 
 /* ---------- mapa interactivo de regiones ---------- */
 .mapa-card{
