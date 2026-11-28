@@ -41,7 +41,7 @@
   ],
   "regiones": [
     {
-      "nombre": "Quebrada de Humahuaca",
+      "nombre": "Quebrada",
       "id": "quebrada",
       "pernoctaciones": 148100,
       "viajeros": 77458,
@@ -109,7 +109,7 @@
       "parte": 28.8
     },
     {
-      "nombre": "Valles Jujeños",
+      "nombre": "Valle",
       "id": "valles",
       "pernoctaciones": 19556,
       "viajeros": 11570,
@@ -143,7 +143,7 @@
       "parte": 7.6
     },
     {
-      "nombre": "Yungas Jujeñas",
+      "nombre": "Yungas",
       "id": "yungas",
       "pernoctaciones": 15342,
       "viajeros": 7997,
