@@ -48,6 +48,14 @@
   "via": "via {r}"
  },
  "textos": {
+  "(% de camas)": "(% de lits)",
+  "(% de habitaciones)": "(% de chambres)",
+  "(% de noches)": "(% de nuits)",
+  "(%)": "(%)",
+  "(cantidad)": "(nombre)",
+  "(noches)": "(nuits)",
+  "(personas)": "(personnes)",
+  "(promedio diario)": "(moyenne par jour)",
   ", en las mismas cuatro regiones que recorre esta guía. Sirven para dimensionar cada lugar antes de elegir dónde dormir. Además de las noches y los viajeros, la tabla desglosa quién se aloja —residentes y no residentes— y en qué tipo de establecimiento: hoteleros o para-hoteleros.": ", dans les quatre mêmes régions que parcourt ce guide. Ils aident à situer chaque lieu avant de choisir où dormir. Outre les nuits et les voyageurs, le tableau détaille qui séjourne —résidents et non-résidents— et dans quel type d'établissement : hôtels ou autres hébergements.",
   ", enero a mayo de 2026.": ", janvier à mai 2026.",
   ", vía Wikimedia Commons (redimensionada y con ajuste de color).": ", via Wikimedia Commons (redimensionné et ajusté en couleur).",
