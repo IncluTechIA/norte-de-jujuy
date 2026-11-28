@@ -428,7 +428,7 @@ select:focus-visible{outline:2px solid var(--rojo); outline-offset:1px}
 .region-facts li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--region); flex:none; margin-top:.52rem}
 .region-facts strong{font-weight:600}
 .region-meta{margin:auto 0 0; padding-top:.85rem; border-top:1px dashed var(--linea); display:grid; gap:.5rem}
-.region-meta div{display:grid; grid-template-columns:92px minmax(0,1fr); gap:.7rem; align-items:baseline}
+.region-meta div{display:grid; grid-template-columns:minmax(120px,max-content) minmax(0,1fr); gap:.7rem; align-items:baseline}
 .region-meta dt{font-size:.66rem; text-transform:uppercase; letter-spacing:.1em; font-weight:700; color:var(--tinta-suave)}
 .region-meta dd{margin:0; font-size:.85rem; color:var(--tinta)}
 .region-places{list-style:none; display:flex; flex-wrap:wrap; gap:.3rem .35rem; margin:0; padding:0}
