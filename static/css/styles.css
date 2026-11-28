@@ -664,6 +664,23 @@ select:focus-visible{outline:2px solid var(--rojo); outline-offset:1px}
   [data-tip]::after{transition:none}
 }
 
+/* ---------- tablas de la EOH ordenables ---------- */
+.tabla-hint{font-size:.74rem; color:var(--tinta-suave); margin:0 0 .55rem}
+.tabla-numeros thead th{position:relative}
+.th-orden{
+  display:inline; padding:0; border:0; background:none; text-align:inherit;
+  font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; cursor:pointer;
+}
+.th-orden::after{
+  content:"↕"; position:absolute; top:50%; right:.14rem; transform:translateY(-50%);
+  font-size:.74em; line-height:1; opacity:.32; pointer-events:none; transition:opacity .15s, color .15s;
+}
+.th-orden:hover::after, .th-orden:focus-visible::after{opacity:.85}
+th[aria-sort="ascending"] .th-orden::after{content:"↑"; opacity:1; color:var(--rojo)}
+th[aria-sort="descending"] .th-orden::after{content:"↓"; opacity:1; color:var(--rojo)}
+.th-orden:focus-visible{outline:2px solid var(--rojo); outline-offset:2px; border-radius:4px}
+@media (prefers-reduced-motion:reduce){ .th-orden::after{transition:none} }
+
 /* ---------- mapa interactivo de regiones ---------- */
 .mapa-card{
   background:var(--blanco); border:1px solid var(--linea); border-radius:var(--radio);

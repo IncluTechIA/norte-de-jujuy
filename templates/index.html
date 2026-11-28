@@ -273,11 +273,12 @@
 
       <h3 class="tabla-title" id="tabla-regiones">Tabla 1 · Indicadores hoteleros por región</h3>
       <p class="tabla-nota">Qué mide cada columna: <strong>Viajeros</strong>, las personas alojadas al menos una noche; <strong>Pernoctaciones</strong>, la suma de noches de todos esos viajeros; <strong>Estadía</strong>, el promedio de noches por viajero; <strong>No residentes</strong>, el porcentaje de noches de gente que no vive en Jujuy; <strong>Ocupación</strong>, las habitaciones ocupadas sobre las disponibles; <strong>Ocupación de plazas</strong>, las camas ocupadas sobre las ofrecidas; <strong>Plazas</strong>, el promedio diario de camas disponibles; <strong>Establecimientos</strong>, la cantidad de alojamientos relevados por la encuesta.</p>
+      <p class="tabla-hint">Tocá un encabezado para ordenar por ese dato.</p>
       <div class="tabla-scroll">
         <table class="tabla-numeros">
           <caption class="visually-hidden">Indicadores hoteleros por región, <span class="periodo">{{ est.periodo }}</span></caption>
           <thead>
-            <tr><th scope="col">Región</th><th scope="col">Viajeros<br />(personas)</th><th scope="col">Pernoctaciones<br />(noches)</th><th scope="col">Estadía<br />(noches)</th><th scope="col">No residentes<br />(% de noches)</th><th scope="col">Ocupación<br />(% de habitaciones)</th><th scope="col">Ocup. plazas<br />(% de camas)</th><th scope="col">Plazas<br />(promedio diario)</th><th scope="col">Establecimientos<br />(cantidad)</th></tr>
+            <tr><th scope="col"><button type="button" class="th-orden" data-col="0">Región</button></th><th scope="col"><button type="button" class="th-orden" data-col="1">Viajeros<br />(personas)</button></th><th scope="col"><button type="button" class="th-orden" data-col="2">Pernoctaciones<br />(noches)</button></th><th scope="col"><button type="button" class="th-orden" data-col="3">Estadía<br />(noches)</button></th><th scope="col"><button type="button" class="th-orden" data-col="4">No residentes<br />(% de noches)</button></th><th scope="col"><button type="button" class="th-orden" data-col="5">Ocupación<br />(% de habitaciones)</button></th><th scope="col"><button type="button" class="th-orden" data-col="6">Ocup. plazas<br />(% de camas)</button></th><th scope="col"><button type="button" class="th-orden" data-col="7">Plazas<br />(promedio diario)</button></th><th scope="col"><button type="button" class="th-orden" data-col="8">Establecimientos<br />(cantidad)</button></th></tr>
           </thead>
           <tbody>
             {% for r in est.regiones %}
@@ -311,18 +312,19 @@
       </div>
       <h3 class="tabla-title" id="tabla-tipos">Tabla 2 · Oferta hotelera y para-hotelera</h3>
       <p class="tabla-nota"><strong>Hoteleros</strong> son los hoteles, hosterías y apart-hoteles (establecimientos de más de 12 plazas con servicio de recepción). <strong>Para-hoteleros</strong> son campings, albergues juveniles, casas de familia y otros alojamientos sin servicio de recepción. La encuesta mide los dos por separado porque tienen precios, estadías y ocupación muy distintos.</p>
+      <p class="tabla-hint">Tocá un encabezado para ordenar por ese dato.</p>
       <div class="tabla-scroll tabla-tipos">
         <table class="tabla-numeros">
           <caption class="visually-hidden">Oferta hotelera y para-hotelera por región, <span class="periodo">{{ est.periodo }}</span></caption>
           <thead>
             <tr>
-              <th scope="col" rowspan="2">Región</th>
+              <th scope="col" rowspan="2"><button type="button" class="th-orden" data-col="0">Región</button></th>
               <th scope="col" colspan="3">Hoteleros</th>
               <th scope="col" colspan="3">Para-hoteleros</th>
             </tr>
             <tr>
-              <th scope="col">Establ.<br />(cantidad)</th><th scope="col">Plazas<br />(promedio diario)</th><th scope="col">Ocup.<br />(%)</th>
-              <th scope="col">Establ.<br />(cantidad)</th><th scope="col">Plazas<br />(promedio diario)</th><th scope="col">Ocup.<br />(%)</th>
+              <th scope="col"><button type="button" class="th-orden" data-col="1">Establ.<br />(cantidad)</button></th><th scope="col"><button type="button" class="th-orden" data-col="2">Plazas<br />(promedio diario)</button></th><th scope="col"><button type="button" class="th-orden" data-col="3">Ocup.<br />(%)</button></th>
+              <th scope="col"><button type="button" class="th-orden" data-col="4">Establ.<br />(cantidad)</button></th><th scope="col"><button type="button" class="th-orden" data-col="5">Plazas<br />(promedio diario)</button></th><th scope="col"><button type="button" class="th-orden" data-col="6">Ocup.<br />(%)</button></th>
             </tr>
           </thead>
           <tbody>
@@ -802,5 +804,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 <script src="{{ url_for('static', filename='js/site.js') }}" defer></script>
 <script src="{{ url_for('static', filename='js/numeros.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/tablas.js') }}" defer></script>
 </body>
 </html>
