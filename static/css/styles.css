@@ -712,4 +712,14 @@ select:focus-visible{outline:2px solid var(--rojo); outline-offset:1px}
   .mapa-card{padding:1rem .95rem}
   .mapa-canvas{height:360px}
   .region-deptos li{font-size:.8rem}
+  .mapa-leyenda{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem}
+  .mapa-leyenda button{width:100%; justify-content:center; padding:.4rem .5rem}
+  .tabs-mov{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:1fr; gap:.35rem; padding:.6rem .65rem 0}
+  .tabs-mov .tab{
+    display:flex; flex-wrap:wrap; align-items:baseline; justify-content:center; align-content:center;
+    column-gap:.3rem; row-gap:.1rem; padding:.55rem .45rem;
+    font-size:.84rem; line-height:1.25; text-align:center;
+  }
+  .tabs-mov .tab small{width:100%; font-size:.66rem; line-height:1.3}
+  .tabs-mov .mov-icon{margin-right:0}
 }
